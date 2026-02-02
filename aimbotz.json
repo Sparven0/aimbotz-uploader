@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AimbotzSession",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "player_id": {
+      "type": "string",
+      "description": "Optional SteamID or anonymous UUID"
+    },
+    "kills": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "accuracy": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "time": {
+      "type": "string",
+      "description": "Session duration (e.g. 2:34)"
+    },
+    "raw_line": {
+      "type": "string",
+      "description": "Original AIMBOTZ console output"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["raw_line", "timestamp"]
+}

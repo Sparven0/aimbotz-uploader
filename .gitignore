@@ -1,0 +1,14 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build
+/bin
+/pkg
+
+# OS
+.DS_Store
+Thumbs.db
